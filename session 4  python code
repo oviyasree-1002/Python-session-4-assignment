@@ -1,0 +1,19 @@
+marks = int(input("Enter marks: "))
+attendance = int(input("Enter attendance: "))
+disciplinary_issue = input("Any disciplinary issue? (True/False): ")
+
+if marks >= 80 and attendance >= 75 and disciplinary_issue == "False":
+    print("Eligible for Scholarship")
+else:
+    print("Not Eligible for Scholarship")
+ 
+
+subjects = ["Python", "Mathematics", "Physics", "Chemistry"]
+
+subject = input("Enter subject name: ")
+
+if subject in subjects:
+    print("Subject is available")
+else:
+    print("Subject is not available")
+
